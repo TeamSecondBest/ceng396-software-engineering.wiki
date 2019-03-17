@@ -13,14 +13,14 @@ The goal of our project is to help students for finding empty study places. Stud
 
 ***
 # Feature List
-* **Reserving rooms as individual**
+* **Reserving rooms as individual:**
 	The user will be able to reserve a desk in a classroom. If the user wants to study by himself / herself, a room that have less capacity of students will be provided to the user.
-* **Reserving rooms as group**
-	The user who wants to study with his / her friends can reserve a room, or a desks in that room. The number of students and the e-mail addresses of those students must be entered by the user. The invited students must approve their invitations to complete reserving process.
-* ** Public rooms**
-	Public rooms will be provided for students who want to study at silent places.
-* **Private rooms**
-	Private rooms will be able to be reserved by students who want to study at loudly or study privately.
+* **Reserving rooms as group:**
+	The user who wants to study with his / her friends can reserve a room, or desks in that room. The number of students and the e-mail addresses of those students must be entered by the user. The invited students must approve their invitations to complete reserving process.
+* **Public rooms:**
+	Those rooms will be provided for students who want to study at silent places.
+* **Private rooms:**
+	Those rooms will be able to be reserved by students who want to study at loudly or study privately.
 
 ***
 # UI Sketch
