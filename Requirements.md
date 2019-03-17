@@ -13,7 +13,7 @@ The goal of our project is to help students for finding empty study places. Stud
 
 ***
 # UI Sketch
-![1](https://user-images.githubusercontent.com/48527660/54498563-04cc8380-491a-11e9-8864-aae6568d650d.PNG)
+![1](https://user-images.githubusercontent.com/48527660/54498589-5aa12b80-491a-11e9-808a-aed1bbaec782.PNG)
 ![2](https://user-images.githubusercontent.com/48527660/54498571-1ca40780-491a-11e9-92a7-28bed5195a9d.PNG)
 ![3](https://user-images.githubusercontent.com/48527660/54498575-26c60600-491a-11e9-848a-5f65e883b23d.PNG)
 ![4](https://user-images.githubusercontent.com/48527660/54498579-2fb6d780-491a-11e9-9e2a-779a99ae0b63.PNG)
