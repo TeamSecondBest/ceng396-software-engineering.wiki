@@ -12,6 +12,17 @@
 The goal of our project is to help students for finding empty study places. Students will be able to reserve classrooms or rooms that are available in library and school. These rooms will be separated in two types, which are public and private rooms, while private rooms should be preferred by students that want to study with their friends or study loudly, students who want studying alone or search a silent place to study should prefer public rooms. This main functionality of our project will be used through a web page with easy to use user interface. Also the registered students and available rooms will be stored in a database, thus it will allow us to keep track of which students register and which rooms are available to use. 
 
 ***
+# Feature List
+* **Reserving rooms as individual**
+	The user will be able to reserve a desk in a classroom. If the user wants to study by himself / herself, a room that have less capacity of students will be provided to the user.
+* **Reserving rooms as group**
+	The user who wants to study with his / her friends can reserve a room, or a desks in that room. The number of students and the e-mail addresses of those students must be entered by the user. The invited students must approve their invitations to complete reserving process.
+* ** Public rooms**
+	Public rooms will be provided for students who want to study at silent places.
+* **Private rooms**
+	Private rooms will be able to be reserved by students who want to study at loudly or study privately.
+
+***
 # UI Sketch
 ![1](https://user-images.githubusercontent.com/48527660/54498589-5aa12b80-491a-11e9-808a-aed1bbaec782.PNG)
 ![2](https://user-images.githubusercontent.com/48527660/54498571-1ca40780-491a-11e9-92a7-28bed5195a9d.PNG)
