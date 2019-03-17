@@ -13,5 +13,3 @@ The goal of our project is to help students for finding empty study places. Stud
 
 ***
 # UI Sketch
-
-![]([![image](https://i.hizliresim.com/jgOL2G.png)](https://hizliresim.com/jgOL2G))
