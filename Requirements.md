@@ -14,7 +14,5 @@ The goal of our project is to help students for finding empty study places. Stud
 ***
 # UI Sketch
 
-![](http://dosya.co/8dkgay3vkdnv/StudyPlaceFınder-1.png.html)
-
 
 
