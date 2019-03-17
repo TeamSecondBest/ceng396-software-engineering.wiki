@@ -13,4 +13,9 @@ The goal of our project is to help students for finding empty study places. Stud
 
 ***
 # UI Sketch
-https://github.com/TeamSecondBest/Study-Place-Finder/issues/1#issue-421961638
+
+![](http://dosya.co/8dkgay3vkdnv/StudyPlaceFınder-1.png.html)
+
+
+
+
