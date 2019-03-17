@@ -13,4 +13,4 @@ The goal of our project is to help students for finding empty study places. Stud
 
 ***
 # UI Sketch
-![1](https://user-images.githubusercontent.com/48527660/54497239-443ea400-4909-11e9-9a40-2b35c97e7723.jpeg)
+![1](https://user-images.githubusercontent.com/48527660/54497239-443ea400-4909-11e9-9a40-2b35c97e7723.jpeg = 250x250) 
