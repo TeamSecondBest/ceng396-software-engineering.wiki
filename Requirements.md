@@ -13,4 +13,4 @@ The goal of our project is to help students for finding empty study places. Stud
 
 ***
 # UI SKECTH
-
+https://github.com/TeamSecondBest/Study-Place-Finder/issues/1#issue-421961638
