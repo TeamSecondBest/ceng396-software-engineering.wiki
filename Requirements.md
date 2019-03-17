@@ -18,4 +18,3 @@ The goal of our project is to help students for finding empty study places. Stud
 
 
 
-
