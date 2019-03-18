@@ -1,6 +1,8 @@
-# Project Title: Study Place Finder
+# Project Title
+### Study Place Finder
 ***
-# Team Name: SecondBest
+# Team Name
+### SecondBest Team
 ***
 # Team Members
 *  Ece Yılmaz 201611064 / c1611064@student.cankaya.edu.tr / Team Leader
@@ -14,13 +16,17 @@ The goal of our project is to help students for finding empty study places. Stud
 ***
 # Feature List
 * **Reserving rooms as individual:**  
-	The user will be able to reserve a desk in a classroom. If the user wants to study by himself / herself, a room that have less capacity of students will be provided to the user.
+The user will be able to reserve a desk in a classroom. If the user wants to study by himself / herself, a room that have less capacity of students will be provided to the user.
 * **Reserving rooms as group:**  
-	The user who wants to study with his / her friends can reserve a room, or desks in that room. The number of students and the e-mail addresses of those students must be entered by the user. The invited students must approve their invitations to complete reserving process.
+The user who wants to study with his / her friends can reserve a room, or desks in that room. The number of students and the e-mail addresses of those students must be entered by the user. The invited students must approve their invitations to complete reserving process.
 * **Public rooms:**  
-	Those rooms will be provided for students who want to study at silent places.
+Those rooms will be provided for students who want to study at silent places.
 * **Private rooms:**  
-	Those rooms will be able to be reserved by students who want to study at loudly or study privately.
+Those rooms will be able to be reserved by students who want to study at loudly or study privately.
+* **Favourite rooms:**  
+Users will be able to add their favorite classrooms / rooms that they have already studied in to the favorite list. They can also do this for the rooms they want to study in the future.
+* **Registered rooms:**  
+Users that have registration in classrooms / rooms will be able to keep track of current situation of those rooms.
 
 ***
 # UI Sketches
