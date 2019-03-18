@@ -34,3 +34,9 @@ Users that have registration in classrooms / rooms will be able to keep track of
 ![2](https://user-images.githubusercontent.com/48527660/54498571-1ca40780-491a-11e9-92a7-28bed5195a9d.PNG)
 ![3](https://user-images.githubusercontent.com/48527660/54498575-26c60600-491a-11e9-848a-5f65e883b23d.PNG)
 ![4](https://user-images.githubusercontent.com/48527660/54498579-2fb6d780-491a-11e9-9e2a-779a99ae0b63.PNG)
+
+***
+# UML Use Case Diagram
+![usecase](https://user-images.githubusercontent.com/48527660/54504810-43783300-4946-11e9-9763-251c3e5deee4.jpeg)
+
+***
